@@ -1,0 +1,38 @@
+# (c) AnJo Consulting PTE LTD 2026. All rights reserved.
+# Chat fills in the field "versions" by its id: report_address in chat/host/windows.py.
+name: Bug report
+description: Something in Codie, its installer or its Chat window does not work
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everybody can read this page.** Leave out names of people and clients, names of folders, passwords, and anything private from a conversation. Do not attach Chat's logs.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: If there was a message, copy its exact text. Take out anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: What did you do just before?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Chat fills this in. If it is empty, write which Windows you have.
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send it
+      options:
+        - label: There is nothing private in this report or in its pictures.
+          required: true
